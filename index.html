@@ -202,6 +202,96 @@
     font-style: italic;
     margin-top: 20px;
 }
+
+/* FOUR-STAGE CONFIRMATION */
+
+#confirmation-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(12px);
+    font-family: Georgia, serif;
+}
+
+.confirmation-box {
+    width: min(390px, 100%);
+    padding: 38px 28px;
+    text-align: center;
+    background: rgba(19, 15, 19, 0.97);
+    border: 1px solid rgba(143, 23, 40, 0.65);
+    box-shadow: 0 0 45px rgba(0, 0, 0, 0.65);
+    color: #e8dfe3;
+}
+
+#confirmation-step {
+    color: #b77c8c;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+#confirmation-title {
+    color: #e8dfe3;
+    font-size: 25px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+#confirmation-message {
+    color: #b9adb3;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.confirmation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.confirmation-buttons button {
+    padding: 11px 22px;
+    border: 1px solid #75404c;
+    background: #751020;
+    color: white;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.confirmation-buttons button:last-child {
+    background: transparent;
+    color: #c7b7be;
+}
+
+/* FINAL CONFIRMATION DESIGN */
+
+.confirmation-box.final-stage {
+    background: linear-gradient(
+        145deg,
+        #29151e,
+        #171117,
+        #21131c
+    );
+    border-color: rgba(190, 112, 137, 0.7);
+    padding: 48px 30px;
+    box-shadow: 0 0 65px rgba(100, 25, 55, 0.25);
+}
+
+.confirmation-box.final-stage #confirmation-title {
+    font-size: 27px;
+    line-height: 1.6;
+    color: #f0dce2;
+}
+
+.confirmation-box.final-stage #confirmation-message {
+    color: #c5adb7;
+}
+
 </style>
 </head>
 <body>
@@ -560,36 +650,92 @@ requestAnimationFrame(frameLoop);
 <div id="letter-overlay">
     <div class="letter-box">
 
-        <h2>A little note, meant for you.</h2>
+       
+<h2>A little note, meant for you.</h2>
 
-        <p>
-            Funny how some things arrive without being planned. A passing moment, an unexpected conversation, or simply crossing paths with someone you hadn't known before.
-        </p>
+<p>Merry Christmas!</p>
 
-        <p>
-            Life has its own peculiar way of bringing people into our days. Some stay for years, others only pass through, and some leave a little impression without even realizing it. Perhaps that's what makes certain encounters worth appreciating. They don't need a grand reason or a long history to mean something.
-        </p>
+<p>
+    I hope this season has been kinder to you. I hope you've had
+    reasons to smile, moments worth remembering, and nights that
+    feel a little lighter than the ones before.
+</p>
 
-        <p>
-            I suppose not every good thing needs to be understood right away. Sometimes, it's enough to appreciate a moment for what it is, without questioning where it might lead or what it may become.
-        </p>
+<p>
+    It's funny how some people come into our lives without us
+    really expecting them to. Sometimes, it starts with a simple
+    conversation, an unexpected message, or a moment that doesn't
+    seem particularly special at first. Then, somewhere along the
+    way, you find yourself looking forward to hearing from that
+    person again.
+</p>
 
-        <p>
-            So, among all the things this little flower could represent, let it be a reminder that even the smallest encounters can make an ordinary day a little more interesting.
-        </p>
+<p>
+    I guess that's one of the little things I've come to appreciate.
+</p>
 
-        <p>
-            And if there's one thing I hope you carry with you beyond this Christmas, it's the thought that there are still countless beautiful things waiting to find their way into your life. Some may come unexpectedly, some may take their time, but I hope you never stop welcoming them.
-        </p>
+<p>
+    And honestly, I'm glad I got the chance to be someone you could
+    talk to, even if it was only through a screen. I'm glad I could
+    comfort you in some way. I just never liked hearing you say you
+    cried that night. I wish those nights had been a little easier
+    on you, and I hope there are fewer of them now.
+</p>
 
-        <p>
-            I hope this little surprise finds you at the right moment and gives you a reason to smile.
-        </p>
+<p>
+    I may not always have the perfect words, and I won't pretend I
+    can make every difficult day disappear. But if you ever need
+    someone to listen, remember that I'm only one DM away. You can
+    message me whenever you feel like talking, and I'll always do
+    my best to reply.
+</p>
 
-        <div class="letter-closing">
-            Merry Christmas.<br><br>
-            Until another unexpected crossing of paths.
-        </div>
+<p>
+    Now, I won't pretend this is just an ordinary Christmas greeting.
+    There are a few things I've kept to myself, and perhaps some of
+    my little hints have already given me away.
+</p>
+
+<p>
+    I don't know exactly when it happened, but somewhere between the
+    conversations, the unexpected moments, and the little things,
+    you became someone I found myself thinking about more than I
+    initially expected.
+</p>
+
+<p>
+    I'm not writing this to ask for anything, nor do I want you to
+    feel that you have to respond in any particular way. I simply
+    thought you deserved to know that someone genuinely appreciates
+    having you around.
+</p>
+
+<p>
+    So, among all the Christmas wishes being shared tonight, here's
+    one more:
+</p>
+
+<p>
+    I hope life becomes gentler with you. I hope you find more
+    reasons to smile, and I hope you never forget that you're
+    appreciated more than you might realize.
+</p>
+
+<p>
+    And perhaps, by now, you've figured out that this little letter
+    was never meant for just anyone.
+</p>
+
+<p>Merry Christmas. Take care of yourself, okay?</p>
+
+<p class="letter-closing">
+    — Someone who wanted to be a little more honest this Christmas.
+</p>
+
+<p class="letter-hint">
+    You can close this letter whenever you're ready.
+</p>
+
 
         <div class="letter-hint">TAP ANYWHERE TO CLOSE</div>
 
@@ -620,11 +766,34 @@ requestAnimationFrame(frameLoop);
         </button>
 
         <div id="name-error">
-            Nu uh... this letter isn't for you. ♥
+            Apologies, But your not the one im looking for ♥
         </div>
 
     </div>
 </div>
+
+<!-- CONFIRMATION POPUPS -->
+<div id="confirmation-overlay">
+    <div class="confirmation-box">
+
+        <p id="confirmation-step">01 — THE INTRODUCTION</p>
+
+        <h2 id="confirmation-title">
+            Oh hi there, it's you.
+        </h2>
+
+        <p id="confirmation-message">
+            Do you want to proceed?
+        </p>
+
+        <div class="confirmation-buttons">
+            <button id="confirmation-yes">Yes</button>
+            <button id="confirmation-no">Not now</button>
+        </div>
+
+    </div>
+</div>
+
 <!-- POPUP INTERACTION -->
 <script>
 const letterOverlay = document.getElementById('letter-overlay');
@@ -634,6 +803,19 @@ const flowerCanvas = document.getElementById('gl');
 const nameInput = document.getElementById('visitor-name');
 const nameSubmit = document.getElementById('name-submit');
 const nameError = document.getElementById('name-error');
+
+const confirmationOverlay = document.getElementById('confirmation-overlay');
+const confirmationBox = document.querySelector('.confirmation-box');
+
+const confirmationStep = document.getElementById('confirmation-step');
+const confirmationTitle = document.getElementById('confirmation-title');
+const confirmationMessage = document.getElementById('confirmation-message');
+
+const confirmationYes = document.getElementById('confirmation-yes');
+const confirmationNo = document.getElementById('confirmation-no');
+
+let currentConfirmation = 0;
+
 
 const acceptedNames = [
     "rhaine chloe",
@@ -647,6 +829,7 @@ flowerCanvas.addEventListener('click', () => {
     nameOverlay.style.display = 'flex';
     nameInput.focus();
 });
+
 
 let hasTried = false;
 
@@ -663,11 +846,14 @@ function checkName() {
     if (acceptedNames.includes(enteredName)) {
         nameOverlay.style.display = 'none';
         nameError.style.display = 'none';
-        letterOverlay.style.display = 'flex';
         nameInput.value = '';
+
+        currentConfirmation = 0;
+        showConfirmation();
+
     } else {
         nameError.textContent =
-            "Nu uh... this letter isn't for you. ♥";
+            "Apologies, but you're not the one I'm looking for.";
 
         nameError.style.display = 'block';
 
@@ -679,6 +865,71 @@ function checkName() {
         nameSubmit.style.cursor = "not-allowed";
     }
 }
+
+const confirmationStages = [
+    {
+        step: "01 — THE INTRODUCTION",
+        title: "Oh hi there, it's you.",
+        message: "Do you want to proceed?",
+        yes: "Yes",
+        no: "Not now"
+    },
+    {
+        step: "02 — THE SECOND THOUGHT",
+        title: "Are you sure?",
+        message: "Just making sure.",
+        yes: "Yes",
+        no: "Go back"
+    },
+    {
+        step: "03 — THE LAST CHECK",
+        title: "Super sure?",
+        message: "There's no turning back now.",
+        yes: "Absolutely",
+        no: "Wait..."
+    },
+    {
+        step: "04 — BEFORE THE LETTER",
+        title: "Please don't get uncomfortable around me after reading it.",
+        message: "I just wanted to be honest with you.",
+        yes: "I'll read it",
+        no: "Take your time."
+    }
+];
+
+function showConfirmation() {
+    const stage = confirmationStages[currentConfirmation];
+
+    confirmationStep.textContent = stage.step;
+    confirmationTitle.textContent = stage.title;
+    confirmationMessage.textContent = stage.message;
+
+    confirmationYes.textContent = stage.yes;
+    confirmationNo.textContent = stage.no;
+
+    confirmationBox.classList.toggle(
+        'final-stage',
+        currentConfirmation === 3
+    );
+
+    confirmationOverlay.style.display = 'flex';
+}
+
+confirmationYes.addEventListener('click', () => {
+    if (currentConfirmation < 3) {
+        currentConfirmation++;
+        showConfirmation();
+    } else {
+        confirmationOverlay.style.display = 'none';
+        letterOverlay.style.display = 'flex';
+    }
+});
+
+confirmationNo.addEventListener('click', () => {
+    confirmationOverlay.style.display = 'none';
+    currentConfirmation = 0;
+});
+
 
 nameSubmit.addEventListener('click', checkName);
 
@@ -697,7 +948,5 @@ letterOverlay.addEventListener('click', () => {
 });
 </script>
 
-</body>
-</html>
 </body>
 </html>
